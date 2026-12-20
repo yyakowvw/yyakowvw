@@ -1,35 +1,7 @@
 {
   "source": "https://github.com/users/yyakowvw/contributions",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 6
-    },
-    {
-      "date": "2025-12-15",
-      "count": 36
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0
-    },
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
-    {
-      "date": "2025-12-18",
-      "count": 83
-    },
-    {
-      "date": "2025-12-19",
-      "count": 18
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0
-    },
     {
       "date": "2025-12-21",
       "count": 0
@@ -1485,11 +1457,15 @@
     {
       "date": "2026-12-19",
       "count": 0
+    },
+    {
+      "date": "2026-12-20",
+      "count": 0
     }
   ],
   "summary": {
-    "total": 812,
-    "active": 30,
+    "total": 669,
+    "active": 26,
     "longest": 7,
     "current": 0,
     "last": "2026-12-08",
